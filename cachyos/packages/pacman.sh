@@ -76,4 +76,5 @@ PACMAN_PACKAGES=(
   udisks2
   dolphin
   otf-hasklig-nerd
+  brave-bin
 )
