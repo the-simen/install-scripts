@@ -134,6 +134,9 @@ echo "Installing NvChad..."
 rm -rf "$HOME/.config/nvim" "$HOME/.local/share/nvim"
 git clone https://github.com/the-simen/nvchad-configs "$HOME/.config/nvim" --depth 1
 
+echo "Configuring Noctalia Greeter for the next boot..."
+sudo bash "$SCRIPT_DIR/setup-greeter.sh"
+
 echo ""
 if command -v notify-send &> /dev/null; then
     notify-send "✅ Done!" "📦 Your old configs were backed up to: $BACKUP_DIR 🔁 Please reboot your system!"

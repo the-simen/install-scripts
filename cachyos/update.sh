@@ -66,6 +66,10 @@ else
     echo "⚠️ flatpak not found, skipping Flatpak apps."
 fi
 
+echo "🔐 Checking Noctalia Greeter..."
+sudo bash "$SCRIPT_DIR/setup-greeter.sh" \
+    || echo "⚠️ Greeter setup failed; the current display manager was not stopped."
+
 # Re-apply what a plain `git pull` does not refresh on its own.
 if [ -f "$HOME/.config/scripts/ensure-noctalia-palettes.sh" ]; then
     echo "🎨 Restoring missing Noctalia palettes..."

@@ -6,6 +6,8 @@ PACMAN_PACKAGES=(
   npm
   neovim
   noctalia
+  noctalia-greeter
+  greetd
   luciole
   discord
   telegram-desktop

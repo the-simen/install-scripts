@@ -13,6 +13,8 @@ command to install my cachy configs
 git clone https://github.com/the-simen/install-scripts/ ~/install-scripts/ && sudo chmod +x ~/install-scripts/cachyos/install.sh && ~/install-scripts/cachyos/install.sh
 ```
 It will install some apps, my config folder, my tmux config and my NvChad config (neovim distribution)
+It also installs Noctalia Greeter and enables greetd for the next boot. An existing display manager is disabled for future boots, not stopped during the current session.
+To configure the greeter separately: `sudo bash ~/install-scripts/cachyos/setup-greeter.sh` (install `noctalia-greeter` and `greetd` first).
 
 use this command if you want to modify application list, it will only clone the repo in ```$HOME/install-scripts```
 ```sh
