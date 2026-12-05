@@ -6,6 +6,7 @@ PACMAN_PACKAGES=(
   npm
   neovim
   noctalia
+  luciole
   discord
   telegram-desktop
   fish
@@ -74,7 +75,6 @@ PACMAN_PACKAGES=(
   satty
   udiskie
   udisks2
-  dolphin
   otf-hasklig-nerd
   brave-bin
 )
