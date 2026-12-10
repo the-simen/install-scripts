@@ -7,6 +7,7 @@ PACMAN_PACKAGES=(
   neovim
   noctalia
   noctalia-greeter
+  umbriel
   greetd
   luciole
   discord
