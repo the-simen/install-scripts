@@ -109,4 +109,5 @@ PACMAN_PACKAGES=(
 
   # Fonts
   otf-hasklig-nerd
+  ttf-jetbrains-mono-nerd
 )
