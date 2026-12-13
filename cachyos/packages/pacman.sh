@@ -1,83 +1,112 @@
 PACMAN_PACKAGES=(
-  cpio
+  # Development
   cmake
   meson
   nodejs
   npm
-  neovim
-  noctalia
-  noctalia-greeter
-  umbriel
-  greetd
-  luciole
-  discord
-  telegram-desktop
-  fish
-  tmux
-  openvpn
-  yazi
-  fastfetch
-  fisher
-  openrgb
-  rsync
+  tree-sitter
+  tree-sitter-cli
+
+  # Editors and version control
   lazygit
-  eza
-  mc
-  btop
-  bat
-  gping
-  steam
-  ntfs-3g
-  clapper
-  gst-libav
-  gst-plugins-base
-  gst-plugins-good
-  gst-plugins-bad
-  gst-plugins-ugly
-  gum
-  networkmanager
-  network-manager-applet
-  networkmanager-openvpn
-  7zip
-  file-roller
+  neovim
+
+  # Shells and terminals
+  fish
+  fisher
   ghostty
   kitty
-  vestop-bin
-  nwg-look
+  tmux
+
+  # Desktop and session
   cliphist
+  desktop-file-utils
+  greetd
+  noctalia
+  noctalia-greeter
+  nwg-look
+  umbriel
   wl-clipboard
-  evtest
-  mpv
+  wlsunset
+
+  # Browsers and communication
+  discord
+  helium-browser-bin
+  telegram-desktop
+  vestop-bin
+
+  # File management and archives
+  7zip
+  cpio
+  file-roller
+  luciole
+  mc
+  yazi
+
+  # Networking
+  curl
+  gping
+  network-manager-applet
+  networkmanager
+  networkmanager-openvpn
+  openvpn
+  rsync
+
+  # CLI utilities and monitoring
+  bat
+  btop
+  dialog
+  eza
+  fastfetch
+  gum
+  jq
+
+  # Graphics and screenshots
   grim
+  hyprpicker
+  imagemagick
+  loupe
+  satty
   slurp
   tesseract
   tesseract-data-eng
-  imagemagick
-  zbar
-  curl
-  desktop-file-utils
-  dialog
-  translate-shell
-  ffmpeg
-  jq
   wf-recorder
-  loupe
-  tree-sitter
-  tree-sitter-cli
-  gnome-calculator
-  wlsunset
-  sound-theme-freedesktop
-  ocean-sound-theme
+  zbar
+
+  # Audio and video
+  clapper
   decibels
   easyeffects
+  ffmpeg
+  gst-libav
+  gst-plugins-bad
+  gst-plugins-base
+  gst-plugins-good
+  gst-plugins-ugly
+  mpv
+  ocean-sound-theme
+  sound-theme-freedesktop
+
+  # Documents and productivity
   evince
-  pamac-aur
-  shelly
-  flatpak
-  hyprpicker
-  satty
+  gnome-calculator
+  translate-shell
+
+  # Storage and devices
+  evtest
+  ntfs-3g
+  openrgb
   udiskie
   udisks2
+
+  # Package management
+  flatpak
+  pamac-aur
+  shelly
+
+  # Games
+  steam
+
+  # Fonts
   otf-hasklig-nerd
-  brave-bin
 )
