@@ -21,6 +21,7 @@ PACMAN_PACKAGES=(
   # Desktop and session
   cliphist
   desktop-file-utils
+  gnome-keyring
   greetd
   noctalia
   noctalia-greeter

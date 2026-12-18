@@ -20,6 +20,11 @@ if ! id -u greeter &>/dev/null; then
 fi
 
 config=/etc/greetd/config.toml
+# Run even when the display manager is already configured: existing installs
+# still need new PAM integration on updates.
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+bash "$SCRIPT_DIR/setup-keyring.sh"
+
 current_manager="$(readlink -f /etc/systemd/system/display-manager.service 2>/dev/null || true)"
 if [[ "$current_manager" == /usr/lib/systemd/system/greetd.service ]] &&
    grep -qxF 'command = "/usr/bin/noctalia-greeter-session"' "$config" &&
