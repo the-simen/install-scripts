@@ -28,6 +28,9 @@ sudo pacman -S --needed --noconfirm git base-devel rust
 echo "Installing core packages..."
 sudo pacman -S --needed --noconfirm "${PACMAN_PACKAGES[@]}"
 
+echo "Keeping three pre-update Snapper snapshots..."
+sudo bash "$SCRIPT_DIR/setup-snapshots.sh"
+
 echo "Installing kitty as default terminal in Nemo..."
 gsettings set org.cinnamon.desktop.default-applications.terminal exec kitty \
   || echo "⚠️ Could not set Nemo terminal (no D-Bus session?), continuing."

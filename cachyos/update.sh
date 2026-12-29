@@ -50,6 +50,10 @@ echo "📦 Installing missing pacman packages..."
 sudo pacman -S --needed --noconfirm "${PACMAN_PACKAGES[@]}" \
     || echo "⚠️ pacman install failed."
 
+echo "🧹 Keeping three pre-update Snapper snapshots..."
+sudo bash "$SCRIPT_DIR/setup-snapshots.sh" \
+    || echo "⚠️ Snapper snapshot retention setup failed."
+
 if command -v paru &> /dev/null; then
     echo "📦 Installing missing AUR packages..."
     paru -S --needed --noconfirm "${AUR_PACKAGES[@]}" \
